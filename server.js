@@ -1,3 +1,6 @@
+console.log("🚀 Twilio environment check...");
+console.log("ACCOUNT SID:", process.env.TWILIO_ACCOUNT_SID);
+console.log("VERIFY SID:", process.env.TWILIO_VERIFY_SID);
 const express = require("express");
 const cors = require("cors");
 const bodyParser = require("body-parser");
